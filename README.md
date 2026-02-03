@@ -1,0 +1,1 @@
+This is a extension to my older project which dosent contain any sort of GUI/Frontend so updated this project keeping the techstack same i.e. Python -pandas and MySQL for database and used Tkinter for making GUI.
